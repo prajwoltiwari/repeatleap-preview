@@ -163,6 +163,19 @@ section{padding-block:clamp(80px,10vw,128px)}
 .step h3{font-size:1.6rem;letter-spacing:-.025em}
 .step p{color:var(--muted)}
 @media (max-width:860px){.steps{grid-template-columns:1fr}}
+.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start}
+.offer{border-top:1px solid var(--ink);padding-top:24px;display:grid;gap:14px;align-content:start}
+.offer.main{border:1.5px solid var(--ink);border-radius:16px;padding:28px}
+.offer h3{font-size:1.5rem;letter-spacing:-.025em}
+.offer .price{font-size:2.4rem;font-weight:700;letter-spacing:-.04em;line-height:1;margin:0;display:grid;gap:8px}
+.offer .price small{font-size:.95rem;font-weight:500;letter-spacing:0;color:var(--muted)}
+.offer p{color:var(--muted);margin:0}
+.offer p.price{color:var(--ink)}
+.offer ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.offer li{padding:10px 0;border-bottom:1px solid var(--line);font-size:.98rem}
+.offer .btn,.offer .link{justify-self:start;margin-top:6px}
+@media (max-width:900px){.offers{grid-template-columns:1fr}}
+
 
 /* founder */
 .letter{background:var(--band)}
@@ -232,7 +245,7 @@ footer .legal-line{max-width:62ch;line-height:1.5}
     <a class="logo" href="#top" aria-label="RepeatLeap home">
       <svg viewBox="0 0 40 32" aria-hidden="true"><path d="M3 27 Q9 11 15 23 Q23 0 34 8" fill="none" stroke="#141414" stroke-width="4.4" stroke-linecap="round"/><circle cx="34.5" cy="8" r="4.2" fill="#E0301E"/></svg>RepeatLeap
     </a>
-    <nav class="nav-links" aria-label="Main"><a href="#results">Results</a><a href="#work">Our emails</a><a href="#how">How it works</a><a href="#faq">FAQ</a></nav>
+    <nav class="nav-links" aria-label="Main"><a href="#results">Results</a><a href="#work">Our emails</a><a href="#how">Pricing</a><a href="#faq">FAQ</a></nav>
     <a class="btn" href="#audit">Book a free audit</a>
   </div>
 </header>
@@ -379,11 +392,29 @@ footer .legal-line{max-width:62ch;line-height:1.5}
 
 <section id="how" style="padding-top:0" aria-labelledby="howTitle">
   <div class="wrap">
-    <div class="sec-head"><span class="kicker">How it works</span><h2 id="howTitle">Three steps. First flows live in four weeks.</h2></div>
-    <div class="steps">
-      <div class="step"><span class="when">Week 1</span><h3>Audit</h3><p>We go through your Klaviyo account flow by flow and size every revenue leak in dollars.</p></div>
-      <div class="step"><span class="when">Weeks 2 to 4</span><h3>Build</h3><p>Core flows written, designed, built and tested on desktop, mobile and dark mode.</p></div>
-      <div class="step"><span class="when">Month 2 onward</span><h3>Grow</h3><p>Weekly campaigns, constant testing, and a monthly report you can read in two minutes.</p></div>
+    <div class="sec-head"><span class="kicker">Ways to work with us</span><h2 id="howTitle">Fix the flows first. Then decide.</h2></div>
+    <div class="offers">
+      <div class="offer">
+        <h3>Retention audit</h3>
+        <p class="price">Free<small>30-minute call</small></p>
+        <p>We go through your store and Klaviyo account flow by flow and size every revenue leak in dollars.</p>
+        <ul><li>What fires, what is missing, what is broken</li><li>The three fixes worth the most money</li><li>Yours to keep, whatever you decide</li></ul>
+        <a class="link" href="#audit">Book the audit</a>
+      </div>
+      <div class="offer main">
+        <h3>Core flow setup</h3>
+        <p class="price">$700<small>one time, live in 14 days</small></p>
+        <p>The four flows that recover most lost revenue, written, designed, built and tested in your Klaviyo account.</p>
+        <ul><li>Welcome series</li><li>Browse abandonment</li><li>Abandoned cart</li><li>Abandoned checkout</li><li>8 to 10 emails in your brand voice</li><li>Signup form and offer setup</li><li>Results review 30 days after launch</li></ul>
+        <a class="btn" href="#audit">Start with an audit</a>
+      </div>
+      <div class="offer">
+        <h3>Monthly retention</h3>
+        <p class="price">Custom<small>quoted after your audit</small></p>
+        <p>For brands that want email and SMS run for them every week once the core flows are working.</p>
+        <ul><li>Weekly campaigns, planned and sent</li><li>Post-purchase, winback and VIP flows</li><li>SMS</li><li>Monthly revenue report</li><li>Month to month, 30 days notice</li></ul>
+        <a class="link" href="#audit">Talk about it on the audit</a>
+      </div>
     </div>
   </div>
 </section>
@@ -406,11 +437,12 @@ footer .legal-line{max-width:62ch;line-height:1.5}
     <h2 id="faqTitle">Questions.</h2>
     <div>
       <details open><summary>Is the audit really free?</summary><p>Yes. It is a 30-minute call at no cost and with no obligation. You keep everything we find, whether you work with us or not.</p></details>
-      <details><summary>Who is this for?</summary><p>Shopify brands doing $50k a month or more that already have customers and a list, but get less than a quarter of revenue from email and SMS.</p></details>
+      <details><summary>Who is this for?</summary><p>Shopify brands doing $20k a month or more that run paid ads and get less than a quarter of revenue from email and SMS.</p></details>
       <details><summary>Who does the work?</summary><p>A senior Klaviyo team with years of Shopify retention work behind it: strategists, copywriters, designers and a Klaviyo developer. I lead your account and stay your point of contact.</p></details>
       <details><summary>Do we need Klaviyo?</summary><p>Klaviyo is where we do our best work. If you use something else, we will tell you on the audit whether switching is worth it.</p></details>
       <details><summary>How fast do we see revenue?</summary><p>Flow revenue usually shows within the first month. Campaign revenue builds over the first quarter.</p></details>
-      <details><summary>Is there a contract?</summary><p>Month to month with 30 days notice.</p></details>
+      <details><summary>Is there a contract?</summary><p>Flow setup is a fixed one-time price, paid upfront. Monthly retention is month to month with 30 days notice.</p></details>
+      <details><summary>Can we do the flow setup without a monthly plan?</summary><p>Yes. Most brands start there. You own everything we build, and 30 days after launch we review the results with you.</p></details>
       <details><summary>What do you need from us?</summary><p>Klaviyo and Shopify access, your brand assets, and about 30 minutes a week for approvals.</p></details>
     </div>
   </div>
